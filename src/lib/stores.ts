@@ -25,6 +25,7 @@ const STORES: { name: string; domains: string[] }[] = [
   { name: "Synology", domains: ["synology.com"] },
   { name: "Bose", domains: ["bose.com"] },
   { name: "Seagate", domains: ["seagate.com"] },
+  { name: "eBay", domains: ["ebay.com"] },
 ];
 
 const TRACKING_PARAMS = ["gclid", "fbclid", "msclkid", "cmpid", "icid"];
